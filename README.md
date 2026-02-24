@@ -1,25 +1,29 @@
-# 🎓 Career Guidance & Counseling Platform
+# 📚 Educational Webinars & Workshops Platform
 
-A modern, responsive React web application designed to connect students with career guidance and professional counseling services. Features dual-role support for students and administrators with an intuitive interface and seamless user experience.
+A responsive React/Vite application that connects learners with live and recorded webinars, workshops, and learning resources. The platform supports two roles—**participants** and **administrators**—and offers intuitive browsing, registration, calendar tracking, discussion, and content management features.
 
 ---
 
 ## ✨ Key Features
 
-### 👨‍🎓 Student Features
-- **Personal Dashboard** – Overview of bookings, progress, and recommended career paths
-- **Career Exploration** – Browse and filter careers across multiple industries
-- **Find Counselors** – Discover and filter counselors by specialization and expertise
-- **Session Booking** – Schedule one-on-one or group counseling sessions
-- **Profile Management** – Edit personal info, skills, and career interests
-- **Resource Access** – View career guides and learning materials
+### 👥 Participant Features
+- **Browse Webinars** – Search and filter upcoming and past events by topic, speaker, or date
+- **Save Favorites** – Bookmark webinars for later
+- **Register & Attend** – Sign up for live sessions and access them when they start
+- **Live Session Access** – Join ongoing webinars straight from the platform
+- **Certificates** – Download certificates after completion
+- **Discussion Board** – Ask questions and engage with other learners
+- **Calendar & Progress** – View your schedule and track attendance
+- **Profile Management** – Update personal information and view registrations
+- **Announcements** – Stay informed with platform-wide news
 
-### 👨‍💼 Admin Features
-- **Admin Dashboard** – Monitor user activity, sessions, and platform statistics
-- **Counselor Management** – Add, edit, and manage counselor profiles
-- **Resource Management** – Create and update career resources and guides
-- **Engagement Tracking** – Analytics and user activity monitoring
-- **Platform Health** – Real-time performance metrics and insights
+### 🛠 Admin Features
+- **Admin Dashboard** – Overview of users, webinars, and registrations
+- **Webinar Management** – Create, edit, and delete webinar/workshop listings
+- **User Management** – View and manage participant accounts
+- **Registrations** – Track who has signed up for each event
+- **Resource & Announcement Management** – Publish guides and news updates
+- **Speaker & Sponsor Profiles** – Manage information about presenters and partners (if used)
 
 ---
 
@@ -27,69 +31,60 @@ A modern, responsive React web application designed to connect students with car
 
 ### Prerequisites
 - **Node.js** v14+ ([Download](https://nodejs.org/))
-- **npm** v6+ (comes with Node.js)
+- **npm** v6+ (bundled with Node.js)
 
-### Installation & Setup
+### Install & Run
 
-1. **Clone the Repository**
+1. **Clone the repository**
    ```bash
-   git clone <repository-url>
-   cd "carrier guaidance"
+   git clone https://github.com/harshith130/educational-webinars-and-workshops.git
+   cd educational-webinars-and-workshops
    ```
 
-2. **Install Dependencies**
+2. **Install dependencies**
    ```bash
    npm install
    ```
 
-3. **Start Development Server**
+3. **Start the development server**
    ```bash
    npm run dev
    ```
 
-4. **Open in Browser**
+4. **Open in your browser**
    ```
    http://localhost:3000
    ```
 
-### Demo Login
-
-**Use any credentials:**
-- Email: `test@example.com` (or any email)
-- Password: `demo123` (or any password)
-- Role: Select "Student" or "Admin"
-
-> 💡 This is a demo application with mock authentication. All data is stored locally.
+> 🔐 Authentication is mocked; log in with any email/password and choose the appropriate role.
 
 ---
 
 ## 📂 Project Structure
 
 ```
-career-guidance/
+educational-webinars/
 ├── src/
 │   ├── components/
 │   │   └── Navbar.jsx                # Navigation component
 │   ├── pages/
-│   │   ├── Login.jsx                # User authentication
-│   │   ├── SignUp.jsx               # User registration
-│   │   ├── UserDashboard.jsx        # Student dashboard
+│   │   ├── BrowseWebinars.jsx       # List and filter webinars
+│   │   ├── SavedWebinars.jsx        # User bookmarks
+│   │   ├── LiveSession.jsx          # Join live events
+│   │   ├── CertificatePage.jsx      # Download certificates
+│   │   ├── DiscussionBoard.jsx      # Forum for learners
+│   │   ├── Calendar.jsx             # User schedule
+│   │   ├── UserDashboard.jsx        # Participant homepage
 │   │   ├── AdminDashboard.jsx       # Admin overview
-│   │   ├── CareerPaths.jsx          # Career exploration
-│   │   ├── CounsellorList.jsx       # Find counselors
-│   │   ├── BookSession.jsx          # Session booking
-│   │   ├── UserProfile.jsx          # Profile management
-│   │   ├── AdminResources.jsx       # Resource management
-│   │   └── AdminCounsellors.jsx     # Counselor management
-│   ├── styles/
-│   │   ├── Common.css               # Global styles
-│   │   ├── Navbar.css               # Navigation styles
-│   │   ├── Login.css                # Auth page styles
-│   │   └── Dashboard.css            # Dashboard styles
-│   ├── App.jsx                      # App root with routing
-│   ├── App.css                      # App-level styles
-│   ├── index.css                    # Global stylesheet
-│   └── main.jsx                     # React entry point
+│   │   ├── AdminWebinars.jsx        # Manage webinars/workshops
+│   │   ├── AdminUsers.jsx           # Manage participants
+│   │   ├── AdminRegistrations.jsx   # View registrations
+│   │   ├── AdminResources.jsx       # Manage learning resources
+│   │   ├── AdminAnnouncements.jsx   # Publish news
+│   │   ├── ...other supporting pages
+│   ├── services/                    # Mock data services (webinars, users, etc.)
+│   ├── context/                     # React contexts (auth, theme, toast)
+│   └── styles/                      # CSS modules
 ├── public/
 │   └── index.html
 ├── package.json
@@ -99,89 +94,60 @@ career-guidance/
 
 ---
 
-## 🎯 User Guides
+## 🎯 Usage Guide
 
-### For Students
+### Participants
 
-1. **Sign Up / Login**
-   - Create account or use demo credentials
-   - Select "Student" role
+1. **Sign up / log in** selecting the "User" role.
+2. **Browse upcoming webinars** from the home or webinars page.
+3. **Save or register** for sessions that interest you.
+4. **Join live sessions** when the event starts from your dashboard.
+5. **Check the calendar** for upcoming events and track progress.
+6. **Download certificates** for completed workshops.
+7. **Post on the discussion board** to ask questions or share feedback.
+8. **Update your profile** and review your registration history.
 
-2. **Explore Careers**
-   - Navigate to "Explore Career Paths"
-   - Filter by field or search
-   - Click any career for detailed information
+### Administrators
 
-3. **Find a Counselor**
-   - Visit "Find Counselors"
-   - Filter by specialization
-   - Review profiles and ratings
-
-4. **Book a Session**
-   - Click "Book Session" 
-   - Select counselor and session type
-   - Choose date/time
-   - Confirm booking
-
-5. **Manage Profile**
-   - Update personal information
-   - Add skills and interests
-   - View session history
-
-### For Admins
-
-1. **Login as Admin**
-   - Use demo credentials
-   - Select "Admin" role
-
-2. **View Dashboard**
-   - Monitor key metrics
-   - Track user activity
-   - Review session statistics
-
-3. **Manage Counselors**
-   - Add new counselor profiles
-   - Edit existing information
-   - Remove inactive counselors
-
-4. **Manage Resources**
-   - Create career resources/guides
-   - Edit resource content
-   - Delete outdated materials
-
-5. **Monitor Engagement**
-   - View user activity logs
-   - Track session bookings
-   - Review platform usage
+1. **Log in as admin** using any credentials and choose the "Admin" role.
+2. **Access the admin dashboard** to monitor platform activity.
+3. **Create, edit, or remove webinars** in the Admin Webinars section.
+4. **Manage users and registrations** through the respective pages.
+5. **Publish announcements and resources** to keep participants informed.
 
 ---
 
-## 🛣️ All Routes
+## 🔗 Routes
 
-| Route | Purpose | Role |
-|-------|---------|------|
-| `/` | Login/Home | Public |
-| `/signup` | User Registration | Public |
-| `/user/dashboard` | Dashboard | Student |
-| `/user/career-paths` | Career Exploration | Student |
-| `/user/counsellors` | Find Counselors | Student |
-| `/user/book-session` | Book Session | Student |
-| `/user/profile` | Profile Management | Student |
-| `/admin/dashboard` | Admin Overview | Admin |
-| `/admin/resources` | Manage Resources | Admin |
-| `/admin/counsellors` | Manage Counselors | Admin |
+| Route                    | Purpose                    | Role     |
+|--------------------------|----------------------------|----------|
+| `/`                      | Login / Home               | Public   |
+| `/signup`                | Registration               | Public   |
+| `/user/dashboard`        | Participant dashboard      | User     |
+| `/user/webinars`         | Browse webinars            | User     |
+| `/user/saved`            | Saved webinars             | User     |
+| `/user/calendar`         | Calendar view              | User     |
+| `/user/live`             | Live session access        | User     |
+| `/user/certificate`      | Certificates page          | User     |
+| `/user/discussion`       | Discussion board           | User     |
+| `/admin/dashboard`       | Admin overview             | Admin    |
+| `/admin/webinars`        | Manage webinars            | Admin    |
+| `/admin/users`           | User management            | Admin    |
+| `/admin/registrations`   | Registrations list         | Admin    |
+| `/admin/resources`       | Manage resources           | Admin    |
+| `/admin/announcements`   | Announcements              | Admin    |
 
 ---
 
-## 🎨 Technology Stack
+## 💡 Technology Stack
 
-| Technology | Purpose |
-|-----------|---------|
-| **React 18** | UI library & component framework |
-| **React Router v6** | Client-side routing & navigation |
-| **Vite** | Build tool & development server |
-| **CSS3** | Styling with gradients & animations |
-| **JavaScript (ES6+)** | Application logic |
+| Technology           | Purpose                               |
+|----------------------|---------------------------------------|
+| **React 18**         | UI library & component framework      |
+| **React Router v6**  | Client-side routing                   |
+| **Vite**             | Development server & build tool       |
+| **CSS3**             | Styling                               |
+| **JavaScript (ES6+)**| Application logic                     |
 
 ---
 
